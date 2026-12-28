@@ -1,0 +1,37 @@
+@import 'tailwindcss';
+@import 'pretendard/dist/web/variable/pretendardvariable-dynamic-subset.css';
+@import '@fontsource/jua';
+@import '@fontsource/do-hyeon';
+@import '@fontsource/black-han-sans';
+@import '@fontsource/gaegu';
+@import '@fontsource/nanum-pen-script';
+@import '@fontsource/gamja-flower';
+@import '@fontsource/hi-melody';
+
+@theme {
+  --font-sans: 'Pretendard Variable', Pretendard, -apple-system, 'Apple SD Gothic Neo', sans-serif;
+  --color-table: #dfe9ed;
+  --color-paper: #ffffff;
+  --color-ink: #1d2b3a;
+  --color-ink-soft: #566878;
+  --color-line: #bccdd5;
+  --color-guide: #7fcbe4;
+  --color-pencil: #0b6e99;
+  --color-pencil-dark: #085877;
+  --color-fix: #cf2e2b;
+  --color-mark: #ffe066;
+}
+
+@layer base {
+  body { background: var(--color-table); color: var(--color-ink); font-family: var(--font-sans); word-break: keep-all; }
+  :focus-visible { outline: 2px solid var(--color-pencil); outline-offset: 2px; }
+  button, input, textarea, select { font: inherit; }
+}
+
+@utility backdrop-checker {
+  background: repeating-conic-gradient(#e9eff2 0% 25%, #ffffff 0% 50%) 0 0 / 20px 20px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { transition: none !important; scroll-behavior: auto !important; }
+}

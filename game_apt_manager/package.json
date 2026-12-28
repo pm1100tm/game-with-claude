@@ -1,0 +1,68 @@
+{
+  "name": "apt-manager-rpg",
+  "productName": "AptManager",
+  "version": "1.0.0",
+  "description": "19세대 빌라에서 9,500세대 대단지까지, 아파트 관리인 성장 전략 RPG",
+  "author": "game1",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "test": "node --test tests/*.test.js",
+    "e2e": "electron tools/e2e.js",
+    "dist:mac": "electron-builder --mac dmg --universal",
+    "dist:win": "electron-builder --win nsis --x64"
+  },
+  "build": {
+    "appId": "kr.game1.aptmanager",
+    "productName": "AptManager",
+    "files": [
+      "main.js",
+      "src/**/*"
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "mac": {
+      "category": "public.app-category.games",
+      "icon": "build/icon.png",
+      "identity": "-",
+      "hardenedRuntime": false,
+      "artifactName": "AptManager-${version}-mac-${arch}.${ext}",
+      "extendInfo": {
+        "LSHasLocalizedDisplayName": true
+      },
+      "extraResources": [
+        {
+          "from": "build/ko.lproj",
+          "to": "ko.lproj"
+        }
+      ]
+    },
+    "win": {
+      "icon": "build/icon.png",
+      "artifactName": "AptManager-${version}-win-setup.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "language": "1042",
+      "shortcutName": "관리소장 키우기",
+      "uninstallDisplayName": "관리소장 키우기"
+    },
+    "toolsets": {
+      "nsis": "1.2.1"
+    },
+    "dmg": {
+      "title": "관리소장 키우기"
+    }
+  },
+  "devDependencies": {
+    "electron": "^45.8.2",
+    "electron-builder": "^26.18.0",
+    "galmuri": "^2.40.3"
+  }
+}

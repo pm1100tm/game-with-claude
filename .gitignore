@@ -1,0 +1,47 @@
+# OS / 에디터
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+
+# 의존성
+node_modules/
+
+# 빌드 결과물
+# (game_apt_manager/build/ 는 앱 아이콘 등 패키징 원본이라 무시하지 않는다)
+dist/
+.next/
+out/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+
+# 환경 변수 / 비밀 정보
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+
+# 로컬 데이터
+# (minecraft-3d/src/data/ 는 소스 코드라서 data/ 전체를 무시하지 않는다)
+/shorts_maker/data/
+/emoticon_maker/data/
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+
+# 테스트 스크린샷
+/game_apt_manager/shots/
+
+# 로그 / 임시 파일
+*.log
+*.tmp
+
+# AI 도구 상태 파일
+.bkit/
+.superpowers/
+.claude/settings.local.json
