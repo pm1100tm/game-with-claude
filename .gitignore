@@ -17,6 +17,13 @@ coverage/
 *.tsbuildinfo
 next-env.d.ts
 
+# Godot (metalslug)
+# *.import, *.uid 파일은 Godot이 필요로 하므로 무시하지 않는다.
+.godot/
+/metalslug/build/
+export_credentials.cfg
+*.tpz
+
 # 환경 변수 / 비밀 정보
 .env
 .env.*
@@ -36,6 +43,7 @@ next-env.d.ts
 
 # 테스트 스크린샷
 /game_apt_manager/shots/
+/metalslug/assets/characters/hero_source/test_play.gif
 
 # 로그 / 임시 파일
 *.log

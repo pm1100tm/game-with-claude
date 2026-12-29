@@ -1,0 +1,24 @@
+config_version=5
+
+[application]
+
+config/name="Run and Gun"
+config/version="0.1.0"
+config/icon="res://assets/icon.png"
+run/main_scene="res://scenes/game.tscn"
+config/features=PackedStringArray("4.8")
+
+[display]
+
+window/size/viewport_width=480
+window/size/viewport_height=270
+window/size/window_width_override=1440
+window/size/window_height_override=810
+window/stretch/mode="viewport"
+window/stretch/scale_mode="integer"
+
+[rendering]
+
+textures/canvas_textures/default_texture_filter=0
+textures/vram_compression/import_etc2_astc=true
+2d/snap/snap_2d_transforms_to_pixel=true
