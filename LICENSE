@@ -1,0 +1,89 @@
+Copyright (c) 2026 pm1100tm (https://github.com/pm1100tm)
+All Rights Reserved.
+
+================================================================================
+한국어
+================================================================================
+
+이 저장소의 소스 코드, 문서, 그림, 소리와 그 밖의 모든 자료(이하 "저작물")에
+대한 권리는 저작권자에게 있습니다. 이 저장소가 공개되어 있다는 사실은 저작물의
+사용을 허락한다는 뜻이 아닙니다.
+
+1. 금지 사항
+   저작권자의 사전 서면 허락 없이 저작물의 전부 또는 일부를 다음과 같이 이용할
+   수 없습니다.
+   - 사용, 실행, 복제, 수정, 병합, 2차적 저작물 작성
+   - 배포, 게시, 전송, 재허락(서브라이선스), 판매
+   - 상업적 또는 비상업적 제품이나 서비스에 포함
+
+2. 예외
+   - GitHub 이용약관에 따라 GitHub의 기능으로 이 저장소를 열람하거나 포크하는 것
+   - 저작권법 등 관련 법률이 저작권자의 허락 없이도 허용하는 이용
+
+3. 제3자 자료
+   제3자가 권리를 가진 자료에는 이 문서가 아니라 해당 자료의 라이선스나 약관이
+   적용됩니다.
+   - Galmuri 글꼴: SIL Open Font License 1.1
+     (game_apt_manager/src/fonts/LICENSE.txt)
+   - Pretendard 글꼴: SIL Open Font License 1.1
+     (shorts_maker/public/fonts/LICENSE.txt)
+   - PixelLab으로 생성한 그림: PixelLab 이용약관
+     (생성 기록: metalslug/assets/ 아래의 각 SOURCE.md)
+   - 패키지 관리자로 설치하는 외부 라이브러리: 각 라이브러리의 라이선스
+
+4. 보증의 부인과 책임의 제한
+   저작물은 "있는 그대로" 제공되며, 상품성, 특정 목적에의 적합성, 권리 비침해를
+   포함하여 명시적이든 묵시적이든 어떠한 보증도 하지 않습니다. 법이 허용하는
+   범위에서 저작권자는 저작물로 인해 발생한 어떠한 손해에 대해서도 책임지지
+   않습니다.
+
+5. 이용 허락 문의
+   https://github.com/pm1100tm
+
+한국어와 영어 내용이 서로 다를 경우 한국어 내용이 우선합니다.
+
+================================================================================
+English
+================================================================================
+
+All rights in the source code, documentation, graphics, audio, and other
+materials in this repository (the "Work") are reserved by the copyright holder.
+The public availability of this repository does not grant any license to use the
+Work.
+
+1. Restrictions
+   Without the prior written permission of the copyright holder, you may not, in
+   whole or in part:
+   - use, run, copy, modify, merge, or create derivative works of the Work;
+   - distribute, publish, transmit, sublicense, or sell the Work; or
+   - include the Work in any commercial or non-commercial product or service.
+
+2. Exceptions
+   - Viewing and forking this repository through GitHub's functionality, as
+     provided by the GitHub Terms of Service.
+   - Any use that applicable law permits without the copyright holder's
+     permission.
+
+3. Third-Party Materials
+   Materials owned by third parties are governed by their own licenses or terms,
+   not by this document.
+   - Galmuri fonts: SIL Open Font License 1.1
+     (game_apt_manager/src/fonts/LICENSE.txt)
+   - Pretendard font: SIL Open Font License 1.1
+     (shorts_maker/public/fonts/LICENSE.txt)
+   - Graphics generated with PixelLab: PixelLab terms of service
+     (generation records: the SOURCE.md files under metalslug/assets/)
+   - External libraries installed through package managers: their respective
+     licenses
+
+4. Disclaimer of Warranty and Limitation of Liability
+   THE WORK IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE, AND NONINFRINGEMENT. TO THE EXTENT PERMITTED
+   BY LAW, THE COPYRIGHT HOLDER SHALL NOT BE LIABLE FOR ANY CLAIM, DAMAGES, OR
+   OTHER LIABILITY ARISING FROM THE WORK.
+
+5. Permission Requests
+   https://github.com/pm1100tm
+
+If the Korean and English versions differ, the Korean version prevails.
