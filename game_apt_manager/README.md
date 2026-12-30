@@ -31,7 +31,3 @@ npm run dist:win   # 윈도우 설치 파일
 ```
 - `src/js/data.js` 단지, 민원, 사건, 대사 / `sim.js` 규칙 / `map.js` 지도 / `mini.js` 미니게임 / `battle.js` 대화 / `art.js` 그래픽 / `game.js` 본편
 - 글꼴: Galmuri (SIL OFL 1.1, `src/fonts/LICENSE.txt`). 그림과 소리는 모두 코드로 만든다.
-
-## ETC
-- d1c6d92e-0cab-43f3-952f-8f7bda72c13c
-
